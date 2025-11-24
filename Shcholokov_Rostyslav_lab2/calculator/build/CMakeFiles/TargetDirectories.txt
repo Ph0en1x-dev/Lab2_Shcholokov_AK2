@@ -1,0 +1,4 @@
+/home/phoenix_dev/Shcholokov_Rostyslav_lab2/calculator/build/CMakeFiles/calc.dir
+/home/phoenix_dev/Shcholokov_Rostyslav_lab2/calculator/build/CMakeFiles/main.dir
+/home/phoenix_dev/Shcholokov_Rostyslav_lab2/calculator/build/CMakeFiles/edit_cache.dir
+/home/phoenix_dev/Shcholokov_Rostyslav_lab2/calculator/build/CMakeFiles/rebuild_cache.dir
